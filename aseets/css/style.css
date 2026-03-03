@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fondo general */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+/* Contenedor centrado */
+.page-wrapper {
+  width: 100%;
+  max-width: 540px;
+}
+
+/* Tarjeta principal */
+.card-container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  padding: 36px 32px;
+}
+
+/* Cabecera */
+.app-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.header-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #fff;
+  margin: 0 auto 14px;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2d3748;
+  letter-spacing: -0.5px;
+}
+
+.app-subtitle {
+  color: #718096;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* Campo de entrada */
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.input-group .form-control {
+  border-radius: 12px !important;
+  border: 2px solid #e2e8f0;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.input-group .form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+  outline: none;
+}
+
+.btn-agregar {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 12px !important;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  white-space: nowrap;
+}
+
+.btn-agregar:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-agregar:active {
+  transform: translateY(0);
+}
+
+/* Barra de estadísticas */
+.stats-bar {
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-bottom: 16px;
+}
+
+.stats-bar .divider {
+  margin: 0 10px;
+  color: #cbd5e0;
+}
+
+/* Lista de tareas */
+.lista-tareas {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lista-tareas li {
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #e2e8f0;
+  transition: background 0.2s;
+}
+
+.lista-tareas li:hover {
+  background: #edf2f7;
+}
+
+/* Tarea realizada */
+.realizada {
+  text-decoration: line-through;
+  color: #a0aec0;
+}
